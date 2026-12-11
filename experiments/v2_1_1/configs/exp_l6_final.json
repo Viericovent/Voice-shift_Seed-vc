@@ -1,0 +1,22 @@
+{
+  "experiment": "L6 final evaluation",
+  "sources": [
+    "17-09-2026 07.48(2)",
+    "17-09-2026 08.00",
+    "17-09-2026 08.00(3)"
+  ],
+  "presets": [
+    "Lumine",
+    "Furina"
+  ],
+  "seed": 20261205,
+  "target_rms_dbfs": -20.0,
+  "orders": [
+    "BA",
+    "BA",
+    "BA",
+    "AB",
+    "AB",
+    "AB"
+  ]
+}

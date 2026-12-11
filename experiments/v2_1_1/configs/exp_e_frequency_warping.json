@@ -1,0 +1,13 @@
+{
+  "experiment": "E",
+  "source": "17-09-2026 08.00",
+  "target": "furina",
+  "betas": [
+    0.9,
+    1.0,
+    1.1
+  ],
+  "method": "shape_spectral_envelope, cepstral envelope lifter 1 ms",
+  "formant_ratio_min": 0.25,
+  "formant_ratio_max": 2.0
+}

@@ -1,0 +1,44 @@
+{
+  "target": "furina",
+  "control_rate_hz": 200,
+  "smoothing_ms": 25.0,
+  "rank_scope": "speech",
+  "rows": [
+    {
+      "source": "17-09-2026 08.00",
+      "static_filterbank": {
+        "ltas_mae_db": 0.66,
+        "wasserstein_db": 4.049
+      },
+      "adaptive_speech_rank_25": {
+        "ltas_mae_db": 0.653,
+        "wasserstein_db": 3.081,
+        "peak_dbfs": -2.307
+      }
+    },
+    {
+      "source": "17-09-2026 08.03",
+      "static_filterbank": {
+        "ltas_mae_db": 0.704,
+        "wasserstein_db": 4.444
+      },
+      "adaptive_speech_rank_25": {
+        "ltas_mae_db": 0.868,
+        "wasserstein_db": 3.222,
+        "peak_dbfs": -1.737
+      }
+    },
+    {
+      "source": "17-09-2026 07.48(2)",
+      "static_filterbank": {
+        "ltas_mae_db": 2.031,
+        "wasserstein_db": 6.118
+      },
+      "adaptive_speech_rank_25": {
+        "ltas_mae_db": 1.255,
+        "wasserstein_db": 5.361,
+        "peak_dbfs": -2.817
+      }
+    }
+  ]
+}

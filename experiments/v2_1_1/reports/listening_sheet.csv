@@ -1,0 +1,10 @@
+﻿pair_id,file_a,file_b,order,naturalness_a,naturalness_b,intelligibility_a,intelligibility_b,timbre_a,timbre_b,pitch_a,pitch_b,resonance_a,resonance_b,prosody_a,prosody_b,artifacts_a,artifacts_b,preference,notes
+P01,audio/block_stft/17-09-2026_08.00__b2_source.wav,audio/block_stft/17-09-2026_08.00__b2_adaptive_block.wav,AB,,,,,,,,,,,,,,,,
+P02,audio/block_stft/17-09-2026_08.00__b2_static_block.wav,audio/block_stft/17-09-2026_08.00__b2_adaptive_block.wav,AB,,,,,,,,,,,,,,,,
+P03,audio/filterbank/17-09-2026_08.00__c_source.wav,audio/filterbank/17-09-2026_08.00__c_adaptive_speech_rank_25.wav,AB,,,,,,,,,,,,,,,,
+P04,audio/filterbank/17-09-2026_08.00__c_static_filterbank.wav,audio/filterbank/17-09-2026_08.00__c_adaptive_speech_rank_25.wav,AB,,,,,,,,,,,,,,,,
+P05,audio/block_stft/17-09-2026_08.00__b2_adaptive_block.wav,audio/filterbank/17-09-2026_08.00__c_adaptive_speech_rank_25.wav,AB,,,,,,,,,,,,,,,,
+P06,audio/f0/17-09-2026_08.00__f_global_shift.wav,audio/f0/17-09-2026_08.00__f_contour_mapping.wav,AB,,,,,,,,,,,,,,,,
+P07,audio/f0/17-09-2026_08.03__f_global_shift.wav,audio/f0/17-09-2026_08.03__f_contour_mapping.wav,AB,,,,,,,,,,,,,,,,
+P08,audio/f0/17-09-2026_07.48(2)__f_global_shift.wav,audio/f0/17-09-2026_07.48(2)__f_contour_mapping.wav,AB,,,,,,,,,,,,,,,,
+P09,audio/block_stft/17-09-2026_08.00__b2_source.wav,audio/filterbank/17-09-2026_08.00__c_source.wav,AB,,,,,,,,,,,,,,,,

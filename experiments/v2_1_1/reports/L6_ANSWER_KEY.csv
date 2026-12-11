@@ -1,0 +1,7 @@
+pair_id,source,preset,order,variant_a,variant_b,original_a,original_b,target_rms_dbfs
+L6-P01,17-09-2026 07.48(2),Lumine,BA,baseline,final,17-09-2026_07.48_2__lumine__adaptive000.wav,17-09-2026_07.48_2__lumine__adaptive100.wav,-20.0
+L6-P02,17-09-2026 07.48(2),Furina,BA,baseline,final,17-09-2026_07.48_2__furina__adaptive000.wav,17-09-2026_07.48_2__furina__adaptive100.wav,-20.037
+L6-P03,17-09-2026 08.00,Lumine,BA,final,baseline,17-09-2026_08.00__lumine__adaptive000.wav,17-09-2026_08.00__lumine__adaptive100.wav,-20.551
+L6-P04,17-09-2026 08.00,Furina,AB,final,baseline,17-09-2026_08.00__furina__adaptive000.wav,17-09-2026_08.00__furina__adaptive100.wav,-20.0
+L6-P05,17-09-2026 08.00(3),Lumine,AB,final,baseline,17-09-2026_08.00_3__lumine__adaptive000.wav,17-09-2026_08.00_3__lumine__adaptive100.wav,-21.05
+L6-P06,17-09-2026 08.00(3),Furina,AB,baseline,final,17-09-2026_08.00_3__furina__adaptive000.wav,17-09-2026_08.00_3__furina__adaptive100.wav,-21.556

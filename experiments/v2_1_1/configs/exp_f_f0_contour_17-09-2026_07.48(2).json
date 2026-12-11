@@ -1,0 +1,14 @@
+{
+  "experiment": "F",
+  "source": "17-09-2026 07.48(2)",
+  "target": "furina",
+  "global_shift_semitone": 18.0,
+  "chunk_seconds": 0.2,
+  "hop_seconds": 0.1,
+  "mapping": "median dan IQR log-F0 voiced, median filter 5, scale strength 0.5",
+  "safeguards": [
+    "ratio 0.35 sampai 2.83",
+    "F0 80 sampai 500 Hz",
+    "unvoiced tanpa shift"
+  ]
+}

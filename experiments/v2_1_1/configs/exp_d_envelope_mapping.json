@@ -1,0 +1,19 @@
+{
+  "experiment": "D",
+  "source": "17-09-2026 08.00",
+  "target": "furina",
+  "methods": [
+    "cepstral_1ms",
+    "cepstral_2ms",
+    "lpc_40"
+  ],
+  "lifter_ms": {
+    "cepstral_1ms": 1.0,
+    "cepstral_2ms": 2.0
+  },
+  "lpc_order": 40,
+  "clamp_db": 12.0,
+  "target_stride": 4,
+  "n_fft": 2048,
+  "hop_length": 512
+}

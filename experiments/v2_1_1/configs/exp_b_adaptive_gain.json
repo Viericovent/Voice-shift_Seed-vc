@@ -1,0 +1,42 @@
+{
+  "experiment": "B",
+  "source": "17-09-2026 08.00",
+  "target": "furina",
+  "method": "quantile mapping per band pada STFT",
+  "bands_hz": [
+    [
+      80,
+      300
+    ],
+    [
+      300,
+      800
+    ],
+    [
+      800,
+      2000
+    ],
+    [
+      2000,
+      4000
+    ],
+    [
+      4000,
+      8000
+    ]
+  ],
+  "static_gain_db": [
+    -26.154,
+    -2.354,
+    14.092,
+    7.09,
+    10.973
+  ],
+  "clamp_db": 12.0,
+  "smoothing_ms": 250.0,
+  "mask": "speech segments only",
+  "rank_scope": [
+    "all",
+    "speech"
+  ]
+}

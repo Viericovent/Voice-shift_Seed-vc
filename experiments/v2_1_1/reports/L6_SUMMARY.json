@@ -1,0 +1,71 @@
+{
+  "experiment": "L6 final evaluation",
+  "date": "2026-12-05",
+  "seed": 20261205,
+  "baseline": "adaptive strength 0.0, preset sama",
+  "final": "adaptive strength 1.0, preset sama",
+  "loudness_matching": {
+    "method": "RMS diturunkan ke min(RMS baseline, RMS final, -20 dBFS), tanpa boost",
+    "target_rms_dbfs": -20.0
+  },
+  "pairs": [
+    {
+      "pair_id": "L6-P01",
+      "source": "17-09-2026 07.48(2)",
+      "preset": "Lumine",
+      "delta_ltas_db": -0.904,
+      "delta_wasserstein_db": -1.614,
+      "target_rms_dbfs": -20.0
+    },
+    {
+      "pair_id": "L6-P02",
+      "source": "17-09-2026 07.48(2)",
+      "preset": "Furina",
+      "delta_ltas_db": -1.655,
+      "delta_wasserstein_db": -2.77,
+      "target_rms_dbfs": -20.037
+    },
+    {
+      "pair_id": "L6-P03",
+      "source": "17-09-2026 08.00",
+      "preset": "Lumine",
+      "delta_ltas_db": -2.951,
+      "delta_wasserstein_db": -2.118,
+      "target_rms_dbfs": -20.551
+    },
+    {
+      "pair_id": "L6-P04",
+      "source": "17-09-2026 08.00",
+      "preset": "Furina",
+      "delta_ltas_db": -4.008,
+      "delta_wasserstein_db": -3.185,
+      "target_rms_dbfs": -20.0
+    },
+    {
+      "pair_id": "L6-P05",
+      "source": "17-09-2026 08.00(3)",
+      "preset": "Lumine",
+      "delta_ltas_db": -2.3,
+      "delta_wasserstein_db": -2.162,
+      "target_rms_dbfs": -21.05
+    },
+    {
+      "pair_id": "L6-P06",
+      "source": "17-09-2026 08.00(3)",
+      "preset": "Furina",
+      "delta_ltas_db": -4.452,
+      "delta_wasserstein_db": -4.156,
+      "target_rms_dbfs": -21.556
+    }
+  ],
+  "delta_ltas_db": {
+    "mean": -2.712,
+    "min": -4.452,
+    "max": -0.904
+  },
+  "delta_wasserstein_db": {
+    "mean": -2.667,
+    "min": -4.156,
+    "max": -1.614
+  }
+}

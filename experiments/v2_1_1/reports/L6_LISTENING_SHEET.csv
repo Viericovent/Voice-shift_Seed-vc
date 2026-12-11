@@ -1,0 +1,7 @@
+pair_id,source,preset,file_a,file_b,order,naturalness_a,naturalness_b,intelligibility_a,intelligibility_b,timbre_a,timbre_b,pitch_a,pitch_b,resonance_a,resonance_b,prosody_a,prosody_b,artifacts_a,artifacts_b,preference,notes
+L6-P01,17-09-2026 07.48(2),Lumine,audio/l6_final/L6-P01_A.wav,audio/l6_final/L6-P01_B.wav,BA,,,,,,,,,,,,,,,,
+L6-P02,17-09-2026 07.48(2),Furina,audio/l6_final/L6-P02_A.wav,audio/l6_final/L6-P02_B.wav,BA,,,,,,,,,,,,,,,,
+L6-P03,17-09-2026 08.00,Lumine,audio/l6_final/L6-P03_A.wav,audio/l6_final/L6-P03_B.wav,BA,,,,,,,,,,,,,,,,
+L6-P04,17-09-2026 08.00,Furina,audio/l6_final/L6-P04_A.wav,audio/l6_final/L6-P04_B.wav,AB,,,,,,,,,,,,,,,,
+L6-P05,17-09-2026 08.00(3),Lumine,audio/l6_final/L6-P05_A.wav,audio/l6_final/L6-P05_B.wav,AB,,,,,,,,,,,,,,,,
+L6-P06,17-09-2026 08.00(3),Furina,audio/l6_final/L6-P06_A.wav,audio/l6_final/L6-P06_B.wav,AB,,,,,,,,,,,,,,,,

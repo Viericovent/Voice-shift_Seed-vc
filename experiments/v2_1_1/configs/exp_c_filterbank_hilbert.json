@@ -1,0 +1,49 @@
+{
+  "experiment": "C",
+  "source": "17-09-2026 08.00",
+  "target": "furina",
+  "bands_hz": [
+    [
+      80.0,
+      300.0
+    ],
+    [
+      300.0,
+      800.0
+    ],
+    [
+      800.0,
+      2000.0
+    ],
+    [
+      2000.0,
+      4000.0
+    ],
+    [
+      4000.0,
+      8000.0
+    ]
+  ],
+  "control_rate_hz": 200,
+  "filter": "Butterworth bandpass orde 4, sosfiltfilt",
+  "envelope": "Hilbert Transform",
+  "mapping": "quantile per pita",
+  "clamp_db": 12.0,
+  "smoothing_ms": [
+    0.0,
+    25.0,
+    100.0
+  ],
+  "rank_scope": [
+    "all",
+    "speech"
+  ],
+  "static_gain_db": [
+    -17.831,
+    -1.273,
+    14.226,
+    6.727,
+    12.552
+  ],
+  "reconstruction_error_db": -28.473
+}

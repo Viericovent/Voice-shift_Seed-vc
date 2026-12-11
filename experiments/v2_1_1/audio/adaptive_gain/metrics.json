@@ -1,0 +1,54 @@
+{
+  "source": "17-09-2026 08.00",
+  "target": "furina",
+  "metrics": [
+    {
+      "peak_dbfs": -7.174,
+      "rms_dbfs": -24.0,
+      "clipping_ratio": 0.0,
+      "nan_inf": false,
+      "duration_s": 26.645,
+      "spectral_flux": 0.655063,
+      "ltas_mae_db": 11.018,
+      "wasserstein_db": 11.716,
+      "file": "17-09-2026_08.00__b_source.wav",
+      "variant": "source"
+    },
+    {
+      "peak_dbfs": -0.229,
+      "rms_dbfs": -24.0,
+      "clipping_ratio": 0.0,
+      "nan_inf": false,
+      "duration_s": 26.645,
+      "spectral_flux": 0.657325,
+      "ltas_mae_db": 1.878,
+      "wasserstein_db": 4.428,
+      "file": "17-09-2026_08.00__b_static_eq.wav",
+      "variant": "static_eq"
+    },
+    {
+      "peak_dbfs": -1.443,
+      "rms_dbfs": -24.0,
+      "clipping_ratio": 0.0,
+      "nan_inf": false,
+      "duration_s": 26.645,
+      "spectral_flux": 0.655866,
+      "ltas_mae_db": 1.249,
+      "wasserstein_db": 4.577,
+      "file": "17-09-2026_08.00__b_adaptive_gain.wav",
+      "variant": "adaptive_gain"
+    },
+    {
+      "peak_dbfs": -0.698,
+      "rms_dbfs": -24.0,
+      "clipping_ratio": 0.0,
+      "nan_inf": false,
+      "duration_s": 26.645,
+      "spectral_flux": 0.655679,
+      "ltas_mae_db": 1.83,
+      "wasserstein_db": 4.151,
+      "file": "17-09-2026_08.00__b_adaptive_gain_speech_rank.wav",
+      "variant": "adaptive_gain_speech_rank"
+    }
+  ]
+}

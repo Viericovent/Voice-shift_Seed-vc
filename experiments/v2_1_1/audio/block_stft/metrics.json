@@ -1,0 +1,66 @@
+{
+  "source": "17-09-2026 08.00",
+  "target": "furina",
+  "metrics": [
+    {
+      "ltas_mae_db": 11.018,
+      "wasserstein_db": 11.716,
+      "spectral_flux": 0.655063,
+      "peak_dbfs": -7.174,
+      "rms_dbfs": -24.0,
+      "clipping_ratio": 0.0,
+      "nan_inf": false,
+      "duration_s": 26.645,
+      "variant": "source",
+      "file": "17-09-2026_08.00__b2_source.wav"
+    },
+    {
+      "ltas_mae_db": 1.878,
+      "wasserstein_db": 4.428,
+      "spectral_flux": 0.657325,
+      "peak_dbfs": -0.229,
+      "rms_dbfs": -24.0,
+      "clipping_ratio": 0.0,
+      "nan_inf": false,
+      "duration_s": 26.645,
+      "variant": "static_interp",
+      "file": "17-09-2026_08.00__b2_static_interp.wav"
+    },
+    {
+      "ltas_mae_db": 1.346,
+      "wasserstein_db": 4.08,
+      "spectral_flux": 0.657056,
+      "peak_dbfs": -0.1,
+      "rms_dbfs": -24.207,
+      "clipping_ratio": 0.0,
+      "nan_inf": false,
+      "duration_s": 26.645,
+      "variant": "static_block",
+      "file": "17-09-2026_08.00__b2_static_block.wav"
+    },
+    {
+      "ltas_mae_db": 1.83,
+      "wasserstein_db": 4.151,
+      "spectral_flux": 0.655679,
+      "peak_dbfs": -0.698,
+      "rms_dbfs": -24.0,
+      "clipping_ratio": 0.0,
+      "nan_inf": false,
+      "duration_s": 26.645,
+      "variant": "adaptive_interp",
+      "file": "17-09-2026_08.00__b2_adaptive_interp.wav"
+    },
+    {
+      "ltas_mae_db": 0.553,
+      "wasserstein_db": 3.464,
+      "spectral_flux": 0.655409,
+      "peak_dbfs": -0.908,
+      "rms_dbfs": -24.0,
+      "clipping_ratio": 0.0,
+      "nan_inf": false,
+      "duration_s": 26.645,
+      "variant": "adaptive_block",
+      "file": "17-09-2026_08.00__b2_adaptive_block.wav"
+    }
+  ]
+}
