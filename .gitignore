@@ -1,23 +1,23 @@
+# Python
 .venv/
-runtime/seedvc/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-logs/*.log*
-data/temp/*
-data/output/*
-data/input/*
-config/user_presets.json
-runtime/
-data/derived/
-backup/
-docs/audit_inventory.csv
+
+# Environment
 .env
 .env.*
 !.env.example
 
-# Rekaman sumber, referensi karakter, dan hasil konversi lokal.
+# Log, data lokal, dan artefak
+logs/*.log*
 /data/
+backup/
+runtime/
+config/user_presets.json
+docs/audit_inventory.csv
+
+# Media audio/video: rekaman sumber, referensi karakter, hasil konversi
 *.wav
 *.flac
 *.ogg
@@ -27,7 +27,7 @@ docs/audit_inventory.csv
 *.opus
 *.mp4
 
-# Bobot model dan paket dataset lokal.
+# Bobot model dan paket dataset lokal
 *.safetensors
 *.ckpt
 *.pth
